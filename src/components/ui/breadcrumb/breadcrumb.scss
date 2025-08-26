@@ -1,0 +1,27 @@
+.breadcrumb-wrapper {
+  font-size: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  height: 40px;
+  gap: 4px;
+  align-items: center;
+
+  a {
+    color: #007bff;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .breadcrumb-current {
+    font-weight: bold;
+    color: #333;
+  }
+
+  .breadcrumb-separator {
+    margin: 0 4px;
+    color: #999;
+  }
+}
